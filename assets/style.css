@@ -1,0 +1,152 @@
+:root {
+    /* Paleta Corporativa Pro (Midnight & Slate) */
+    --bg-main: #f8f9fa; /* Gris muy claro (Evita fatiga) */
+    --bg-sidebar: #2c3e50; /* Azul Medianoche (Seriedad) */
+    --bg-card: #ffffff;
+    
+    --primary: #3498db; /* Azul Resaltado (Acciones) */
+    --primary-dark: #2980b9;
+    
+    --text-main: #333333; /* Texto Dark para legibilidad */
+    --text-muted: #6c757d;
+    --text-white: #ffffff;
+    
+    --success: #27ae60; /* Verde Esmeralda */
+    --warning: #f1c40f; /* Ámbar/Amarillo */
+    --danger: #e74c3c; /* Rojo Suave */
+    
+    --border: #e9ecef;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Sidebar Corporativo */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: var(--bg-sidebar);
+    z-index: 1000;
+    padding: 2rem 0;
+    box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+}
+
+.main-content {
+    margin-left: 280px;
+    padding: 2rem 3rem;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.sidebar-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-link.active {
+    color: #ffffff;
+    background-color: var(--primary);
+    border-left: 4px solid #ffffff;
+}
+
+.sidebar-link i {
+    font-size: 1.1rem;
+    margin-right: 1rem;
+}
+
+.sidebar-section-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.4);
+    margin: 1.5rem 1.5rem 0.5rem;
+    letter-spacing: 1px;
+}
+
+/* Top Bar Profesional */
+.top-bar {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 3rem;
+    margin: -2rem -3rem 2rem;
+}
+
+/* Tablas de Inventario Premium */
+.table {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: none;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: var(--bg-sidebar);
+    color: var(--text-white);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    padding: 1rem 1.5rem;
+    border: none;
+}
+
+.table tbody td {
+    padding: 1rem 1.5rem;
+    vertical-align: middle;
+    border-color: var(--border);
+}
+
+/* Fuente Numérica / Monoespaciada */
+.font-numeric {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Card Styling */
+.card {
+    background-color: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 0.6rem 1.5rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Stats Cards (Dashboard) */
+.stat-card {
+    padding: 1.5rem;
+    border-radius: 10px;
+    color: white;
+}
+
+.stat-card.bg-primary { background-color: var(--primary) !important; }
+.stat-card.bg-success { background-color: var(--success) !important; }
+.stat-card.bg-info { background-color: #17a2b8 !important; }
+.stat-card.bg-warning { background-color: var(--warning) !important; color: #333 !important; }
